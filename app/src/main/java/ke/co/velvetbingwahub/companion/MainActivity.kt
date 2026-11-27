@@ -193,7 +193,7 @@ class MainActivity : Activity() {
 
     private fun edit(hintText: String): EditText = EditText(this).apply {
         hint = hintText
-        singleLine = true
+        setSingleLine(true)
         textSize = 16f
     }
 
